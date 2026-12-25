@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:53:05+00:00",
+  "generated_at": "2026-12-25T02:43:22+00:00",
   "market": [
     {
       "title": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
@@ -30,31 +30,31 @@
       "symbol": null
     },
     {
-      "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms",
+      "title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms",
       "source": "Markets",
-      "published": "Thu, 24 Dec 2026 07:41:31 +0530",
+      "published": "Fri, 25 Dec 2026 00:14:27 +0530",
       "symbol": null
     },
     {
-      "title": "Gold subdued as US inflation data fuels Fed rate hike bets",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms",
+      "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
       "source": "Markets",
-      "published": "Thu, 24 Dec 2026 07:39:37 +0530",
+      "published": "Thu, 24 Dec 2026 23:40:53 +0530",
       "symbol": null
     },
     {
-      "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a muted start; Asian shares trade higher",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms",
+      "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
       "source": "Markets",
-      "published": "Thu, 24 Dec 2026 06:57:02 +0530",
+      "published": "Thu, 24 Dec 2026 20:38:14 +0530",
       "symbol": null
     },
     {
-      "title": "Battered Bitcoin braces for $9 billion Christmas expiry",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/battered-bitcoin-braces-for-9-billion-christmas-expiry/articleshow/137000234.cms",
+      "title": "US stocks rise on trade optimism, megacap gains ahead of Christmas",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
       "source": "Markets",
-      "published": "Thu, 24 Dec 2026 06:49:37 +0530",
+      "published": "Thu, 24 Dec 2026 20:20:57 +0530",
       "symbol": null
     }
   ],
@@ -62,9 +62,16 @@
     "RELIANCE": [
       {
         "title": "Reliance Share Price Faces Its Steepest Annual Decline in 15 Years; Crude Oil and Retail Competition Weigh on Sentiment - Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNX1hWRGdFd2dEbEd1anJ3VEk0d1lENElpRHAySklFV2V0V1NnbTcxd25WQkpOY0EtSDA4MEEyVHRGa3R0MHlTLUU1ZnF2eVJzUnVGaEItTC15cEgwRkl4X1NPMzdibFVRdU9lQWVDMEIxc1lMeGc2VXhGbTJZeUV6dFZZQV94aG1yQzZLUGhCd2J5cldPX2pKTy16ZDVjU1h5SVJ2OXk0TlV4akRWX1poa1VubTJVdVJzZTBLRDJnWE9mNWUtWDgtY0RfR0hLTVVIM1dkRnI3RHdPTm5NX1drUEZ5aVNYakRTOEZwZg?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWUR1QUM3RVdqZG1xRE5FaUtFUlF1UUY5WC1mUmRSR19tQjRfdGVMZHB1WWxHWUdXeWdUUVRaazRCb25OM2hRMlJGWE1Ya25KM2dqTDlXS25nQVhlSVRWdlJpTHRKWDlWM2xvSEhyNDB3VEk5enZQdVhfYUhRZXdiN1Q2aEtvTWNtcmNqeFNDaDNUczFOMjBqSHNSa1JXcUE0Tm8weGVFaDB3QnBVZ3hFUThEVFRRV1FTT1Zxa2FpbXc1QkZGV0p3R2gxcFRfWS1NZFNjcGp0S1NJTk9kVWswM0xpUjhhS2ZZM2tV?oc=5",
         "source": "Kotak Neo",
         "published": "Wed, 23 Dec 2026 13:09:50 GMT",
+        "symbol": "RELIANCE"
+      },
+      {
+        "title": "Reliance Industries shares: Why Goldman Sachs sees 33% upside despite 15% YTD crash; Mukesh Ambani-led RIL stock target - Livemint",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNbjZBaVdocFFqa0VweGtZMVp2cGhEN285dW10Yl85NGttaWZXWTlHdEhoWGU4RlRkQ1RJQUJERkxaM2h3NXY0RTNlMFVJUVVkVDh3OGhPS2xNRDc3YU5Md3lqamY5dExuRW13aGR2Mk1Jb2NnMUgxbjhSNG12QVV1Rm1qOHFXSWdtQXVBb3FIQU1meXBGd0ZhZ2EyX2dHOHp2czhBMm1iSUw4ZnVMOVV1d0JCMVU4Q0pxMHA3dWlka1JfeHcxeUhaWlNGbzUxVEtfMXRZQm5icDBMVDJuaHM1R2VEX0hnZ3RGY0ctN3FPUE92NjlYN3E5OG9MNEMxUnFVbHJFMi1EX0VhNVI1RTZ4WlRITdIBmAJBVV95cUxPTzkxeVVtSTZ1UWIwQnlVdDBpODVLcmxaMmFrUDBfMGQ0anprbS1TanZHQmhmTk0zSnhURHZwb3pmYVYwdUZzM1VLVWsxUFJIZ1lHR01Bdi1zcUdQaDhZdUIxMzhFZnl2cThsYWZtc2Y3YWpsQ0p2X1hLbzg5TTFtZmN4N1BLZThXMkwxb0RSeGpjOC1UQ2pJaUFMc2FuVzlQM25YcnNnSGNhczRYX1Y3TUNOVzhvb29WMnJ1NFJVaDc1bUo2ZlZKcnBkRC1WcWZndUJ4MDk0a3lnSi1BaUJSZmd4TUdwRS1WRlVKdHp5bUFpcDVDUjBrU3VWMVBabmxwWEJka0lXcWxWaFB2SV9FWXF0WGxlQjht?oc=5",
+        "source": "Livemint",
+        "published": "Tue, 08 Dec 2026 08:00:00 GMT",
         "symbol": "RELIANCE"
       },
       {
@@ -73,21 +80,14 @@
         "source": "The Economic Times",
         "published": "Wed, 23 Dec 2026 14:41:49 GMT",
         "symbol": "RELIANCE"
-      },
-      {
-        "title": "Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor interest? Buy? - Livemint",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZFozcHdNTE54VjZjeWZ6cUxTN3BHRTM4b29EWnZGZWRic3F6N3RaV3lmRUNkZ3ZEb3JPY3IwbE15VURWS3h3ZWhEM2lFM1NzWm5FTFYwMlRmZVFLcXFBS3pSbzNHeXY0WDBoU2k1RnVqOXFkN1pxV2lUR3c4LWdCc0tuc2lCMG5zRnhmdV9mdW4tc1R6aHhIc3dJRkhUS3dXRVdLNl9EbFBNbU13MzdWMTUxanpHZS1DXzdUZHNnbFNWdl9HOGk2UUhLYVFQZjhoNXdPTFIxN1d6MHRoVkRGak1EcGdHZHNTaHh4NGg0aW14LUNRX1lJcVVmTmTSAYICQVVfeXFMUExqS29CUXlpUS1ET2xGY2VpSmN3THJSWklkQVMwQVVNWDV0Y0xvLXN4c2VGM3EwNE9OMHNnMl8tQzNLczdxOHowUng3WVl1anVLZ1VIRFpQRWNWU2QzMW5LVkVLZHN5b2xJUzdpUFJCSi1hMjV0V2JlZjJnemtWSG1RWWN0c1J3M1JPbVJWZ2V4a0JMdnUwSHc5TUFSNjE5UkF6cUg5aW5xRVc3VkVHMF9rSGU3Q0toVUVoX2RyeHBGM0xqdXRnLTVlaFJNNEdzaGlWaE9JMEFzY284MkJhT09xandxbngtRUpyOFo5dUdnbHpKUDMwaHBQQTdjejk5Z1dn?oc=5",
-        "source": "Livemint",
-        "published": "Thu, 17 Dec 2026 09:39:23 GMT",
-        "symbol": "RELIANCE"
       }
     ],
     "INFY": [
       {
-        "title": "Three stock picks for December 23 as Mehul Kothari flags Titan, Infosys and Avanti Feeds - rajasthan.economictimes.indiatimes.com",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWkhST1FGNjFNMjFDRjMyT2hDNjAxdFlkajkxRkJlVUxnREhVNjJxNjBlLUNKaWRKekEtakxBTEV5MjFmQmZZbC1DY3BJNGZ5SnN1cW01d1hxTC05VHg2QmFSNEdoN0JBcUY2VWMyX1R6a3l3NGFJcGNSRzJsc2MzajNiZDJ6V05TejdXRWZVNjdzU0tuRlNFT3JJWl9mdUFJN2FnY1F3bGtIdVl4LXJidmZfaG01em4xbXZiZDFZcTgtRnRFS29ncEliZ1YzVjFFb21uYjU4TkN1X0FsQWFtM0VaM3dVTDJDQ0JuTTE5Y1Z0dzBGRC14bjlR0gH_AUFVX3lxTE5WMjZjYWo2YUVDUThtQXdnVnM2TXVmQkd3QXJQeUV0NkY0ekhKZ3R0LW9UTXNoUEJIdktKTHRyX0lKVEIwOU5YZGlZSS1RRnNYNUZzRnc0Tjl2Zm1NNWhPMWt0Mm53NFVnd1JCVkg0UnJWUXN0amtxNGpSVlJIREM1aWQydEZobHBUS0tMbDhJd3NPRVFaNGZWNTF6bnJOMnpZQTk2WUhhT2JweGdudmpRZS1SQzBKOXJiTXl4QnpOQk5Ra0dFZE1adWNia0M3QXIwcVlTajlTY080TEVWM0hWUXp0dzlLT2NRWmVkM1ZMWE9UYmZLbmU4R0p0bFIzbw?oc=5",
-        "source": "rajasthan.economictimes.indiatimes.com",
-        "published": "Wed, 23 Dec 2026 09:46:32 GMT",
+        "title": "Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3? - The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMWo1cGhDczBQRFF1amJRRkRYTFVGdDY4UEt5UjNmQXpqU1RyRjlEWjNwUDJaMEpxUkVhcUlXckdRSW9VY204TVEtTUVCVDg5YTVJNGE2UGt3eVhTb1gyMHp1NVAzOVZMS3h4TjVXbUxOckM0dk9yRDNSeXJFMkZmLTdrN3MwUXRZOGZwbndvWGgzdmNmSnJXazJ2VWUxX25ld1FyMnRQdzdoeG5uZ2s4TkJncU52QlpkTVRNaFlfTTlxNHJmQ2hhRG1MZmgxYkZEb0ZlMWJHZFdpeTM1OHlvS1JERnRILXZEeVJkMlJPelVQbVJMb2F4VWdCVVZhQUxYc19Z0gGIAkFVX3lxTE9OY2xDTzBhTFh4anFueC1MQV9nTDV1RzlWYWhtUkx1Q21scEJocEpSenpKLXBDcmo0SmR3MGYzbUF1QnE5QURlX2p6SUx5MUtPM3lteTFYTDZrLUNaM2xuU3NrajdqSzdEOTJtSEVpb01LSmtMRFplR1o0NnJUMzdWRFhuT1FEUWJOWE9vcXc5bXNfbGZoT3ZFUUY1c3hBWnRxZDJuOVZlTnlqSk92Q3pnQmVpeHpLUS1WVnE0M2pzYVVFMVVsZ3FkWTBHWHR3b2RpME1Bbm1KTWxCbVp5NERuM3hmYlBMcVRGdHg1SWVHYkZSTGM4T1pjNHJMaEZPRXMtbGFwOTBFRg?oc=5",
+        "source": "The Economic Times",
+        "published": "Thu, 24 Dec 2026 09:23:29 GMT",
         "symbol": "INFY"
       },
       {
@@ -98,49 +98,42 @@
         "symbol": "INFY"
       },
       {
-        "title": "IT stocks crash again! Mphasis, Coforge, Wipro, Infosys, TCS fall as Nifty IT sheds 7.5% in 9 sessions | Key reasons why - Livemint",
-        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNWUNnUkZqemRkRW5RWVY1VHZUTmpzVHZYMmo4RWVwOS10bU5VQVY4dGhRZG5CMnZxd0Jud2VleDVsTWhRMjFuOW5USkQyZ1E1Nk90WXp2ampMMDBtR3hUQVdYWE9zQWxCRm1mYXJPd3lOaTNKakZwb3JNWjBCUXE2andob20tT3hDTjlOYnVpUm45QWRNZ3RaSnFEckNGM2p6alhFTmd1S3ZSREZiZHNnVHFPRElSUFYtR0ZsVzJ4Ym8zUzJCS0NMd2FfeVBjYzRJZmMtNDl6czhjRlRZRWhpVGIzMmQ0SzJuZTlqZkFJblh1aXNYcUJJRzI0ZWxTNjBKamRZVEJOd3lEU1hiWkpR0gGUAkFVX3lxTE1YWXFvekdJeXBpOS1GZkdTZjA1STV2eXotUlVPYWJtYzlQaElwWGxjOHMzVi1kdkw5Wk9DOHpSUmtPQm43c0tLQVR6THlUOVFsMnU0WlVYeEJueVFCWkhlUll6YTQ4SkFJQTQ5d3VxN3JJMUtYRURoREVLWGExdTFtbzcwRUxnenNpRF93VGxsRVBseHBrWTlQQ2NhWXVEb0xHbVVxTDBhd19ZTW1XS2JfckpLM1VmdmhyQkI0eXZlUTFVU3FQeGowVl9jOUE2ZEphVHBoX042anhBbS1uU0F1bVRvV0U1a1NfTzM0blYxOEE5MDFzeFhneENmaE90VWw5SU1xRzZ1YTQ0XzBGNDRRWFM2eA?oc=5",
-        "source": "Livemint",
-        "published": "Tue, 22 Dec 2026 04:28:09 GMT",
+        "title": "Infosys Subsidiary Stater Belgium Forms JV with HypoPass - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUHZBWVVPOFBmdWFtOWVsRy1mS2lSR3lodTlBQXM5SjQ5Q3BGejJuM2V6dWVGMlBNMWxxWDRLcTVqMFV1SXd5SjZaSWFwMWdkN1h3RDQxODNmQ2JXSVdGbHozWVk0ME54UG1oSldULVV3UzBqS0gtOFFMVldIZWUzaHlCWm9kbXg4bktkTEVwMmNwMk9zUWRwcFlpVXdkOWZHOVQ0dV9iYlFlWl9YUzJZcVlMdTVDcnE2Q0FF?oc=5",
+        "source": "scanx.trade",
+        "published": "Thu, 24 Dec 2026 15:37:02 GMT",
         "symbol": "INFY"
       }
     ],
     "HDFCBANK": [
       {
-        "title": "HDFC Bank, RIL among JioBlackRock Mutual Fund's top 10 stock holdings in November - The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZTR1OGRvOUYxZTdEZHVIbklhS3VoNGRGdkpOVDYyYlUzLW10U05XQTJ6ZjJTZHY1ak5RcnQxLXkxWUhPRHFNdWpaRHhIQnRBTlotYUhDd3BBZVFYSEZicXIyY2UyUkFjd2xqYlUwNUk4UllCZVJmTTZ4aVFOSDBnRm8yVDVxMDE3cjlwRnRuelNMemw1SDZkVHlkTnJDZ2tLc3EybUZyLWN0RDNCYlRCd082VUFkaGM0ZER2bHl6bG5LcmxvaWw1cjVlM2tzcEc2V0hfZVAwNzctVDVZODNvcFQzeFppUDEtaWZqamJBd0dpNkZPS2ViRGtsRl8zVDdpdkE?oc=5",
-        "source": "The Economic Times",
-        "published": "Mon, 21 Dec 2026 08:25:32 GMT",
+        "title": "HDFC Bank Stock Splits: Check Stock Splits History, Ratio, Face Value & Split Date - Kotak Neo",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XRE9Semp6YXhsM19UMlNZNU1lcnpCVzlienBGWFotZ2Zaelc4WHUzZ2FnWlNCM1hXelNFem4tTWZjV0RlclFWVlNXeWI3bGI3VjBkUGdjS2tWR0djYU5mTzBPVjdQM1pmeDhJc0hmS0xyc0hXY1E?oc=5",
+        "source": "Kotak Neo",
+        "published": "Wed, 23 Dec 2026 03:03:17 GMT",
         "symbol": "HDFCBANK"
       },
       {
-        "title": "HDFC Bank, Kotak to YES Bank: What CEO churn, ownership changes mean for bank stocks - The Financial Express",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQei1ESk05SnJ3ZFJ1dGJOdW51aWZsVmlSWHBBRTJpbG13dGkwcnJlc2lfVFNoaG81T0VfLVBTZVVrbHFJQkYzRDlNa29jLUFMdHFXOS1JVks1MUtTWFVmUjl2dWJKVFNFeFJCUW5UTERaRVFUQldVSUlIRzRELW0xQUJ4Und6b3p5VWU3MWdHWE1Qb1YwX1c1bE0zX3R4WEZyWEdTVHpkRVVBR2NybUpjc1FISmtFcTloaFhfaWNnVlFTVUIxakNmRW130gHQAUFVX3lxTE83NTEtU1RxZHgtTHRLR0xHODVwazNmSEdSZVVSQ01XZzNKVnhaNGJERUNMRHB3OWZGVGRRa0YyNXFldExDd1k0SE8zVkh0Xy04VzBXa2pVWHVrY2R6X0Fyc3hLT29HZ1RpREVtTHdxZFItX1M5R3BRNnJVM1dtWjZXSmk0bTBUQk9QVDFxOFpnWDJ5V0VqZm9rY2wtUkxJeXhub0lzZ0pmVkVDYV96bFdUZmtESjZYYnk4R0FIRFMweFdSYmJQWFY0YkcyWGRFd24?oc=5",
-        "source": "The Financial Express",
-        "published": "Wed, 23 Dec 2026 07:41:26 GMT",
+        "title": "HDFC Bank shares slip as sellers dominate - BusinessLine",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ0p2bDJ5LUZpSnVZV0hSQno4cWFaYlR0RXppZTZYUDlJWWJ4eUZteUJKLTRVdFBMdTJBYllBSjVRalltbUdORXQtbTMwS1JlNFRmSUhHRkVDOXdKMnVLOHJGWFQweDdHRVRZZEc0ZkwwTHJWeEdnRzd1VHJpX0tEd0M0Zzl6bGJNR2lMM1RuQlFVdWhvcXlUTVktVGxfaGZ6NGt1TDFEZWlxWG9hOVp1YUZnMlLSAbsBQVVfeXFMT1htTTYtSW5UZ21yYnViQXViRHhtYWlUT1ZKQ2Y1RmFSMXUxTi1QYU5hYlJHdnQ5QVh0MVI0RXUzY2lWVzlYWHBNT3d6T0lHSFhsOVdHWWx6dEFqU04zdmwwWTAwZm9pUUpWdTV4UWt1aWd3OEtacEI0QzBIdUd3YW9pQTB2NkVYY2wtRUlnU2hKNDc5RC1CaWdXZ2xWVXNQUGo4Ym54Qi1zNGxodFZuQ244Nm9GajFpaWpCdw?oc=5",
+        "source": "BusinessLine",
+        "published": "Tue, 22 Dec 2026 09:39:14 GMT",
         "symbol": "HDFCBANK"
       },
       {
-        "title": "HDFC Bank Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More - NDTV Profit",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYXl2YWw0VGEyMUhUcDc2ZmZYbXpPb1pHLVQtcnc5UlBZU0o4bVE1aXVuajI0N2xIMXJMbWhrSzIyS1ZzdWxES0RJOFVDT00zX1pVQmVuQTBpY0J3MlpYcEhnaEJTTHhaX3BXaUVzSXJYVUE2SUhrcm44Q2NueXFuUXhnMUJoaWZBTkktMGdiYWl5c1dCd2tYVVlyNjM3eXowQnRxYUhGeEpBMlVCamxLUjVhMHdLNnVCSktONFRKTFg0VUs10gHMAUFVX3lxTFBtMTA5Ty1JZGpTMDRfdVNoS194Y25DUlR5YlRySjA2LVFrbHUxQTh5LWFJZmY1bExOXzMyWlNHYk81LUo3T1BGRzNmQlNpVDFyUk53S0xCbjRLZ1dBV0EzNUgtZFVEdXYwd2tNbUpaZG9BREZwYTN0eUN2MkQ4TXFzM2llSDFSMzFkcWRjdTBqMEVVeVRBVGFHTUUtNW82cHVFMDZSODduM3J5Rk4wOERjNDNZbDM2dzIweUVmT3lOLXI5dVlBald5WjFWRg?oc=5",
-        "source": "NDTV Profit",
-        "published": "Mon, 21 Dec 2026 11:46:44 GMT",
+        "title": "HDFC Bank Limited Schedules Board Meeting for Financial Results and Announces Trading Window Closure - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX2JTak0tYk9wYXp0TVJpZ1RmYUx0cU5mSmhpb0sxYVVNNGNBWjZaQnNxS1p2Q1UwY0dhQ24xY0NMa0haSHhOaEh5ekFPbE1OVG5YaGR6ckZSTmVVbFRwdWx4NGRna21FMjQ1VXpTSEZUTExkMndKcDVmOFlBbnJ2bk1kVTYteU1mR1dxWWM4Slluc2hJSnk3ckdVQ0ItbU40bkdrdW1TbFAxMzFTbGphNkhvYlRJT09lbFMxLQ?oc=5",
+        "source": "Nasdaq",
+        "published": "Tue, 22 Dec 2026 11:39:00 GMT",
         "symbol": "HDFCBANK"
       }
     ],
     "TCS": [
       {
-        "title": "Stocks to Watch for December 24: TCS, Bharat Electronics, Eicher Motors and more - CNBC TV18",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMDY0UXptRktrMnlxZ0Y2dVBxbXQ1YjlyaGlkVzlUT3ZrQVhlTHR5RnJuYzhLNmdCdkJDT2IxVVo0MDhqM3kwV3hNYmt0ZHhRTUMydTRoSk12SVBqSndBNENPa1ZKMUNzLVBxbEJaTVdkRG1aaHgxa193YThXNDFGMXllUmRMQ1ZnaVlWcFpCZmZXcHQzb21PZzFPZzhMbUQ4c3M1LVd2MXdOMEhuaWFwcHdYQkMyc1dzaGxkZmxRWU55WUx6cFJpaFFQOUNOSGlDdlZ2UzlFX1hseUc1NUVxb193QmxHTVNXNjNRV9IB8gFBVV95cUxPalBKMTNVYk9WNlNwdWFsYmF3WXhoaHY4UTBHOU9VSHl2dXkxM3hxMTJKWDIxanJHYWFfRHhwaWd1YUhpajlkeHVPUHg0U21CU0dsbG1qOGxZUmRwcWhLNlJXN2tGTi0yQ01nSDhqeTNvR0xfM0tlZ2lUa2lzcGVVSVBhRGRDb3J6UjhuNXNDNzlKSE52a0F1YlBJRmxadk9Pcm4tZUlzQlJ2a2YzOE9MTW94M1E4ZElkYllJd0pFLUx4bXRob3FsY1FlUzRLN0lpeHlzMldtdkpCc0dhaGcyYjhWOEhob1BOWHg4aDdQT2RWZw?oc=5",
-        "source": "CNBC TV18",
-        "published": "Wed, 23 Dec 2026 13:35:23 GMT",
-        "symbol": "TCS"
-      },
-      {
-        "title": "Top stocks to watch today: TCS, BEL, Eicher Motors shares in focus on Thursday, Dec 24 | Full list here - Livemint",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTWZZZG9WVU9FbmhZWm10SE5RVmxsQVBwQzNEZUZvS0J6eVV1YU5wdDhNaXBVNWJnYlJFRnZPaEpUZ2YyWTBsbXdxdWpicERlYWo3MWZHZkxtbWRGcXlwXzk1c3JHQUhzcDJNTHdGNGVacFJOUlJ3eFFhWXc1OW51dDl3YmR4dGlDY19iaVdmN1Y5Rmh5MV9WbDd0bTJzQnVqVFpJRWdNM19nTDc1UXhQOUVjRmU5ckpGaDdWeFhMeTlOUHJyTno5SGlkOTFvdWU3cmd0SllmbTRNa25KemNmTm5Ld1JqWkV2TEc2c2lPbWVHYWlYTFduMTdqZ9IBgAJBVV95cUxOVk9lNlREckh4VzJxZ2VicEs1alBWb3RKelBneThySWl1ZEFMMU1tLUlaWTZvZndRS0tWNHF0UkZwZFJDcU1fTUtUa0kzQXIxTjRfU3dhSXZ4MmtOcGdpTFRFZzZnNTdkaUY4Mi0yb056cFdybGh3d1lvdk9EV2hLU1V2VFZVUGRwMlBoQjZWeDJMRjBYem1JRHZVLUZuX1RsVVRWZ2hCSlpEbUJuUXllZ3laNzkwcmx2ak96YnhpRTF5bjlpYzFkRTF4bTdyWTF2Q0RIZFp3d2l0WjJYZ0VqTWxuM0pQbWdHaVFaVU9DMURuMV9HNnpfZXBReDJXSTlm?oc=5",
-        "source": "Livemint",
-        "published": "Thu, 24 Dec 2026 01:51:10 GMT",
+        "title": "TCS releases Q3 FY27 results schedule; third interim dividend issue in focus; check details - Upstox",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV0xTTEVJV1RtdXJzOHdPS09TaG9yVnlFRW9PRHhybVF0TUZzLWE5WDRJS19LUEpBd3JtMl9GYUc3elRsU0NyNXhVWHYwZXRqb1o1eUR6Mzl5RHp2U3N2M3Z3RTRmRTU5QVg5Y0J2ZHdELVF3WnlRLUUwTVhsTUJVY2FQUFNraDVIVnkwN2dMZFJuM1hLN29xSEduZ050LWFlSzdZTWF5T3RtUDduZTZBcG1kaVBSRWpQSXFLZjZxZmlNeWxWaVQ0cTFOS2lya1p3UW1ZdjZwTFBLZjZnc2s0ODljMA?oc=5",
+        "source": "Upstox",
+        "published": "Wed, 23 Dec 2026 11:42:51 GMT",
         "symbol": "TCS"
       },
       {
@@ -149,8 +142,37 @@
         "source": "The Economic Times",
         "published": "Wed, 23 Dec 2026 11:55:48 GMT",
         "symbol": "TCS"
+      },
+      {
+        "title": "TCS Q3 Results: Date, Dividend News, Earnings Call, Share Price History And More - NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSFlzc0c2Y29OMTdCTWM5QXRVcXA4aFJPcDM1SjdiSW1SZ2M3cHZHalFkOFg5a1FLTnZSeFZCaGNHaGE5YzZnbUlQNk5aSVVUcEVFTjA2Q1BWN2JNVFFCZTlEbXlSN2hycVZ1eU5sX0ZlUFMwSVd1STJoUnZPN2htVlk5M3dvSV9uU2hqQUIyN3d6a3g5d3VYSExqSVVxVU1TYVVpeWxRRjBaNG5kRkFIcnY5SXFqMk9TeHZNZtIBxAFBVV95cUxQMklDWDJvT3pUWWx0enZMR1gyYmdrR3huMjZCZ2wydmkzaGxoNTJNaHM2WTFzSVFqajV2b3hJbnlHS3prSFpPMTZ5YXhXclFReHVNb3d5REY3NlV3cFR2S1NudEtHRVpBejVDd1JoOF9qTzBOd2tlMFVkRlIwS1JqVVh4aVdHeC1XYnBYTFN0OVJzWEhxNGM4MWdMNTBYdVV3cXdaX2JRb3ZGdjltOVhCM3A4VDZoMUJ2Y3N6Z19JTm9wbXVj?oc=5",
+        "source": "NDTV Profit",
+        "published": "Wed, 23 Dec 2026 11:47:06 GMT",
+        "symbol": "TCS"
       }
     ],
-    "MAZDOCK": []
+    "MAZDOCK": [
+      {
+        "title": "HAL vs BEL vs BDL vs Mazagon Dock Shipbuilders: Best defence stock to buy? Know experts' views, target price, stop-loss - Livemint",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQX0Y4clJobVR4Ti1aMjJCd1pKTUc1RG0yMzZmX2dsR0ktYlNRZEltWHN5d2RCM05zN1VxRHU0clRwLTYtVWlXa01ucy1MY25YYjZNcGZOVFhxZ2JUZHRUOVBzNGV1NDRiQm9HQlJhZXZUWEJuVURBeFk2eVlLcUIyQi0tYmJMWGpQNzRsQ05HM0NJZlRvckV4MXhpcFhhazVLM3NhSzgtSWVGYzg4RTY4ZTZOV0FvNVhWVHBKbjFYcElMMU1kMFJPT1pCTmpWNVRiYW1lQlJXaG85aHFBaU1zU1hmOGdWY2pkb05pUlY5cnhrMkFFNC0yYm5vNVZNQWNVM1EwcUpETFk1XzFSZ0NnR9IBlgJBVV95cUxPUlZsZ0hIRmp0ZUJaV3Q3VEhWclZic1pDa2RWS2g3eVZXVmU5OEp6ZTZDS0hKaExwdlhNazhZSk9lV1JkUW5JNkNFRnltOWhDR2hqMzh3dGpnb01pV2E5T0JOVU95dnlnSTdBYkNwME1LVDRsQmRCa1hBN3lXcW1Gc3ZSWXQ4ZmtWdDNCTmM4ckg5aW9CRUxTclBGVV9mcUNNdkQ2amNmd0phOUd2UjB5eXhKY2IyZkVDUEZiRWVGaWJiY3NTSGlUWmNZTlhDUWw3T2hyazA3TjFQUm0tM1hpaU1kTm1LcndhU3pSNUlBNlJtOU14eTZuUEx0TWNYMmQtOUoxanBHZGtwUHBrQlYtTUE3MjYxQQ?oc=5",
+        "source": "Livemint",
+        "published": "Mon, 21 Dec 2026 06:31:01 GMT",
+        "symbol": "MAZDOCK"
+      },
+      {
+        "title": "Mazagon Dock Shipbuilders Rights Issue: Check Rights History, Ratio, Face Value & Rights Date - Kotak Neo",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRWZPcFFKZkNTTDVEV3oxdzFxemZ6MXM0UWsxNW1WUmpHYXZDQ3JERHNOUWRDczA0TWgwYUJ5cGduWEd3dXh5ZVJSalBydUJIUUVLc0NvWnljVUVSZlFCcVFBREY4YnRuU2MySmlGYWlmYW1hSjE3cTAxSzctZ0tZMmpReGh1TzJhOVBr?oc=5",
+        "source": "Kotak Neo",
+        "published": "Tue, 22 Dec 2026 01:57:47 GMT",
+        "symbol": "MAZDOCK"
+      },
+      {
+        "title": "Mazagon Dock signs \u20b915,000 crore deal for Andhra Pradesh shipyard - scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNEY0T2t1a3Nrb0Y4aVdUaWpZTEFPYzdWd0xTRWJ3TExFNWp3dDhXUGdabEV6R091YkNieS1DZHlNYmJxZTJHT2NYcjNjY0FENGV4VzRjSEtCc2JPck43LUNDdnVrQkNRZVhLbVhvTkc2UDV2ZHhJLUVsM2ZxU25CTWZUVnZVMUFIQnlldmtOSlU0QThGc2g2RWdJYVRVa216Q053YkxfMkFXZHRVaHYtaFl0ZmVpcDlvYWhQbGFtU3c?oc=5",
+        "source": "scanx.trade",
+        "published": "Wed, 23 Dec 2026 21:57:50 GMT",
+        "symbol": "MAZDOCK"
+      }
+    ]
   }
 }
