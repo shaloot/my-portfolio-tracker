@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:03:08+00:00",
+  "generated_at": "2027-01-02T02:51:09+00:00",
   "base_currency": "INR",
   "display_currencies": [
     "INR"
@@ -9,13 +9,13 @@
   },
   "totals": {
     "INR": {
-      "value": 353773.49,
+      "value": 353668.49,
       "cost": 394103.0,
-      "pnl": -40329.51,
-      "pnl_pct": -10.23,
+      "pnl": -40434.51,
+      "pnl_pct": -10.26,
       "realized": 0.0,
-      "day": 9373.0,
-      "day_pct": 2.72
+      "day": 9038.0,
+      "day_pct": 2.62
     }
   },
   "holdings": [
@@ -29,7 +29,6 @@
       "last": 2518.8999,
       "prev_close": 2432.3999,
       "spark": [
-        2524.3,
         2472.6001,
         2554.8999,
         2576.8999,
@@ -238,7 +237,7 @@
           "day_pct": 3.56
         }
       },
-      "weight_pct": 71.2
+      "weight_pct": 71.22
     },
     {
       "symbol": "INFY",
@@ -250,7 +249,6 @@
       "last": 1086.4,
       "prev_close": 1088.0,
       "spark": [
-        1292.5,
         1276.8,
         1305.3,
         1319.2,
@@ -459,7 +457,7 @@
           "day_pct": -0.15
         }
       },
-      "weight_pct": 12.28
+      "weight_pct": 12.29
     },
     {
       "symbol": "HDFCBANK",
@@ -471,7 +469,6 @@
       "last": 847.9,
       "prev_close": 831.8,
       "spark": [
-        810.3,
         794.7,
         809.9,
         795.45,
@@ -689,10 +686,9 @@
       "currency": "INR",
       "quantity": 10.0,
       "avg_cost": 2520.8,
-      "last": 1876.5,
-      "prev_close": 1853.5,
+      "last": 1866.0,
+      "prev_close": 1876.5,
       "spark": [
-        2470.2,
         2494.8999,
         2538.5,
         2564.6001,
@@ -870,37 +866,38 @@
         1873.3,
         1867.5,
         1853.5,
-        1876.5
+        1876.5,
+        1866.0
       ],
       "stale": false,
       "error": null,
       "figures": {
         "NATIVE": {
           "ccy": "INR",
-          "value": 18765.0,
+          "value": 18660.0,
           "cost": 25208.0,
           "avg": 2520.8,
-          "last": 1876.5,
-          "pnl": -6443.0,
-          "pnl_pct": -25.56,
+          "last": 1866.0,
+          "pnl": -6548.0,
+          "pnl_pct": -25.98,
           "realized": 0.0,
-          "day": 230.0,
-          "day_pct": 1.24
+          "day": -105.0,
+          "day_pct": -0.56
         },
         "INR": {
           "ccy": "INR",
-          "value": 18765.0,
+          "value": 18660.0,
           "cost": 25208.0,
           "avg": 2520.8,
-          "last": 1876.5,
-          "pnl": -6443.0,
-          "pnl_pct": -25.56,
+          "last": 1866.0,
+          "pnl": -6548.0,
+          "pnl_pct": -25.98,
           "realized": 0.0,
-          "day": 230.0,
-          "day_pct": 1.24
+          "day": -105.0,
+          "day_pct": -0.56
         }
       },
-      "weight_pct": 5.3
+      "weight_pct": 5.28
     },
     {
       "symbol": "RELIANCE",
@@ -912,7 +909,6 @@
       "last": 1231.0,
       "prev_close": 1220.7,
       "spark": [
-        1350.2,
         1315.1,
         1344.1,
         1343.3,
